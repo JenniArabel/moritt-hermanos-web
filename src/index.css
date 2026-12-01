@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #003555;
+  --color-brand-navy-dark: #001333;
+  --color-brand-navy-light: #004a73;
+  --color-brand-accent: #FF9800;
+  --color-brand-accent-dark: #E68900;
+  --color-brand-gray: #6b7280;
+  --color-brand-gray-dark: #4b5563;
+  --color-brand-gray-light: #9ca3af;
+
+  --font-sans: "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+html.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: #1c2436;
+  background: #ffffff;
+}
+
+@keyframes whatsapp-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.whatsapp-chat-in {
+  animation: whatsapp-pop-in 0.35s ease-out;
+}
+
+.grecaptcha-badge {
+  bottom: calc(90px + var(--cookie-banner-height, 0px)) !important;
+  transition: bottom 0.3s ease-out !important;
+}
